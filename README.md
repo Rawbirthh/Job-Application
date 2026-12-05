@@ -70,15 +70,15 @@ Visual overview of the hiring process:
 
 ## Tech stack
 
-| Layer | Technologies |
-|---|---|
-| Frontend | React 19, TypeScript, Inertia.js, Tailwind CSS 4, shadcn/ui (Radix) |
-| Backend | Laravel 13, PHP 8.3+, Laravel Fortify, custom policies & roles |
-| Database | MySQL (tests run on in-memory SQLite) |
-| Real-time | Laravel Reverb, Laravel Echo, Pusher protocol, queued broadcasts |
-| Storage / mail | Amazon S3 (resumes & logos), Amazon SES (verification email) |
-| Testing & quality | Pest, PHPStan (Larastan), Pint, ESLint/TypeScript, GitHub Actions CI |
-| Deployment | Docker Compose on AWS EC2, RDS MySQL, IAM role (no keys in code), DuckDNS |
+| Layer             | Technologies                                                              |
+| ----------------- | ------------------------------------------------------------------------- |
+| Frontend          | React 19, TypeScript, Inertia.js, Tailwind CSS 4, shadcn/ui (Radix)       |
+| Backend           | Laravel 13, PHP 8.3+, Laravel Fortify, custom policies & roles            |
+| Database          | MySQL (tests run on in-memory SQLite)                                     |
+| Real-time         | Laravel Reverb, Laravel Echo, Pusher protocol, queued broadcasts          |
+| Storage / mail    | Amazon S3 (resumes & logos), Amazon SES (verification email)              |
+| Testing & quality | Pest, PHPStan (Larastan), Pint, ESLint/TypeScript, GitHub Actions CI      |
+| Deployment        | Docker Compose on AWS EC2, RDS MySQL, IAM role (no keys in code), DuckDNS |
 
 ---
 
