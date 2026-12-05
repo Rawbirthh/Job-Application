@@ -54,7 +54,7 @@ DB_PASSWORD=
 Notes on the rest of the defaults:
 
 - `QUEUE_CONNECTION=database` — already correct. The queue worker is required for queued jobs (verification mail, etc.). `composer dev` starts it automatically.
-- `MAIL_MAILER=log` — verification links are written to `storage/logs/laravel.log`, never delivered. To receive real mail, see the Mailtrap walkthrough in `README.md` ("Email verification (employer onboarding — Feature 38)").
+- `MAIL_MAILER=log` — verification links are written to `storage/logs/laravel.log`, never delivered. To receive real mail, see the Mailtrap walkthrough in [`docs/opencode-workflow.md`](opencode-workflow.md) ("Email verification (employer onboarding — Feature 38)").
 - `REVERB_*` placeholders — fine for local dev; both server and browser read the same values, so messaging works out of the box.
 - `SESSION_DRIVER=database`, `CACHE_STORE=database` — work as-is after migrations.
 - Keep your browser on the same host everywhere (`127.0.0.1:8000` or `localhost:8000`) to avoid cookie/CORS confusion; if you change `APP_URL`, match the browser to it.
